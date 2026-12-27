@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pacer</title>
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141a20" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pacer">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" integrity="sha384-MinO0mNliZ3vwppuPOUnGa+iq619pfMhLVUXfC4LHwSCvF9H+6P/KO4Q7qBOYV5V" crossorigin="anonymous">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" integrity="sha384-SYKAG6cglRMN0RVvhNeBY0r3FYKNOJtznwA0v7B5Vp9tr31xAHsZC0DqkQ/pZDmj" crossorigin="anonymous"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div id="map" aria-label="Map"></div>
+<p id="map-error" hidden>The map couldn’t load. Check your connection.</p>
+<p id="status" role="status" hidden></p>
+<button id="recentre" class="float" hidden>Follow me</button>
+
+<main id="home" class="panel">
+  <button id="start" class="primary">Start</button>
+  <p id="none" class="soft">Your runs will show up here to watch again.</p>
+  <ul id="runs"></ul>
+  <button id="demo" class="quiet">Watch a demo run</button>
+</main>
+
+<section id="live" class="panel row" hidden>
+  <button id="lock" class="primary">Lock touch</button>
+  <button id="finish">Finish</button>
+</section>
+
+<section id="replay" class="panel row" hidden>
+  <button id="play" class="primary">Pause</button>
+  <button id="done">Done</button>
+</section>
+
+<div id="cover" hidden><button id="unlock">Hold to unlock</button></div>
+</body>
+</html>
